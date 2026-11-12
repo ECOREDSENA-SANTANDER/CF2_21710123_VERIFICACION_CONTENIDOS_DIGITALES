@@ -166,7 +166,7 @@
           .tarjeta.bg-white.p-4
             TarjetaAudio.color-acento-botones.mb-0.p-3(
             texto="Pódcast: ¿No verificable significa falso?"
-            :audio="require_src('@/assets/curso/temas/t7/podcast.svg')"
+            :audio="require_src('@/assets/curso/temas/t7/podcast.mp3')"
         )
             .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
             
