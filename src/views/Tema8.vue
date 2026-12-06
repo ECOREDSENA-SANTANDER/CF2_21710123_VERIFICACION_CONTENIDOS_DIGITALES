@@ -49,28 +49,28 @@
                   td IMG-VER-001.jpg
                 tr
                   td #[em Hash] SHA-256
-                  td Coincide con referencia
+                  td Coincide con referencia.
                 tr
                   td EXIF
-                  td Disponible; fecha consistente
+                  td Disponible; fecha consistente.
                 tr
                   td XMP
-                  td Registra procesamiento posterior
+                  td Registra procesamiento posterior.
                 tr
                   td Credencial C2PA
-                  td Disponible
+                  td Disponible.
                 tr
                   td Firma
-                  td Validación satisfactoria
+                  td Validación satisfactoria.
                 tr
                   td Certificado
-                  td Cadena de confianza verificada
+                  td Cadena de confianza verificada.
                 tr
                   td Vinculación
-                  td Coincidente
+                  td Coincidente.
                 tr
                   td Limitación
-                  td No se evaluó la veracidad contextual de la escena
+                  td No se evaluó la veracidad contextual de la escena.
         .col-lg-4.col-10.col-md-7
           img(src='@/assets/curso/temas/t8/img03.png', alt='')
 

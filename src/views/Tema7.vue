@@ -38,28 +38,28 @@
             tbody
               tr
                 td Evidencia confirmada
-                td Superó una comprobación técnica definida
-                td Huella coincidente con referencia
+                td Superó una comprobación técnica definida.
+                td Huella coincidente con referencia.
               tr
                 td Información declarada
-                td Está presente, pero no fue comprobada independientemente
-                td Autor indicado en XMP
+                td Está presente, pero no fue comprobada independientemente.
+                td Autor indicado en XMP.
               tr
                 td Dato ausente
-                td La información esperada no está disponible
-                td No existe credencial C2PA
+                td La información esperada no está disponible.
+                td No existe credencial C2PA.
               tr
                 td Inconsistencia
-                td Dos evidencias presentan diferencias relevantes
-                td Fechas incompatibles
+                td Dos evidencias presentan diferencias relevantes.
+                td Fechas incompatibles.
               tr
                 td No verificable
-                td No hay elementos suficientes para completar la comprobación
-                td No existe archivo de referencia
+                td No hay elementos suficientes para completar la comprobación.
+                td No existe archivo de referencia.
               tr
                 td Limitación
-                td Condición que restringe el alcance
-                td Servicio externo no disponible
+                td Condición que restringe el alcance.
+                td Servicio externo no disponible.
 
     separador
     #t_7_2.titulo-segundo.mb-4(data-aos="zoom-in-left")

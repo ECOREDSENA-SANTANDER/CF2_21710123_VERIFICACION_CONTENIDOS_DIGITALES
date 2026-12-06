@@ -60,11 +60,11 @@
             tbody
               tr
                 td Fuerte (#[em hard binding])
-                td Comprobar correspondencia criptográfica exacta
+                td Comprobar correspondencia criptográfica exacta.
                 td Es sensible a cambios en los datos protegidos.
               tr
                 td Flexible (#[em soft binding])
-                td Relacionar contenidos perceptualmente similares
+                td Relacionar contenidos perceptualmente similares.
                 td Puede conservar utilidad después de redimensionamiento, recodificación u otras transformaciones.
 
     p Una vinculación flexible no equivale a una prueba criptográfica de igualdad. Su valor reside en ayudar a recuperar o relacionar la procedencia cuando el activo ha cambiado. Esta diferencia prepara el análisis de credenciales de contenido, donde los #[em hashes], las firmas, los ingredientes y las acciones se integran en una estructura más amplia.

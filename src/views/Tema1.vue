@@ -70,7 +70,7 @@
                   td VID-001.mp4
                 tr
                   td Operación
-                  td Cálculo de huella digital
+                  td Cálculo de huella digital.
                 tr
                   td Método
                   td SHA-256
@@ -79,13 +79,13 @@
                   td VID-001-REPOSITORIO.mp4
                 tr
                   td Resultado
-                  td Coincidencia de huellas
+                  td Coincidencia de huellas.
                 tr
                   td Interpretación
-                  td Los archivos contienen la misma secuencia de #[em bytes]
+                  td Los archivos contienen la misma secuencia de #[em bytes].
                 tr
                   td Limitación
-                  td La coincidencia no determina por sí sola el contexto real de la grabación
+                  td La coincidencia no determina por sí sola el contexto real de la grabación.
         .col-lg-4.col-10.col-md-7
           img(src='@/assets/curso/temas/t1/img05.png', alt='')
 
